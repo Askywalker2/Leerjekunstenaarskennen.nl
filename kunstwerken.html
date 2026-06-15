@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kunstwerken | Van Gogh tot Picasso</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+.page-header{
+    height:60vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+.page-header h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.artworks{
+    padding:100px 10%;
+}
+
+.artwork-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+
+    display:grid;
+    grid-template-columns:400px 1fr;
+
+    margin-bottom:50px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.artwork-card:hover{
+    transform:translateY(-5px);
+}
+
+.artwork-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.artwork-content{
+    padding:35px;
+}
+
+.artwork-content h2{
+    color:#1E3A5F;
+    margin-bottom:20px;
+}
+
+.artwork-content p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.info-box{
+    background:#f8f8f8;
+    padding:15px;
+    border-left:5px solid #D4A017;
+    border-radius:8px;
+    margin-top:20px;
+}
+
+@media(max-width:900px){
+
+    .artwork-card{
+        grid-template-columns:1fr;
+    }
+
+    .artwork-card img{
+        height:300px;
+    }
+
+    .page-header h1{
+        font-size:42px;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">Leer je kunstenaars kennen</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="kunstenaars.html">Kunstenaars</a></li>
+        <li><a href="kunstwerken.html">Kunstwerken</a></li>
+        <li><a href="museum.html">Museum</a></li>
+        <li><a href="ervaring.html">Onze Ervaring</a></li>
+    </ul>
+</nav>
+
+<section class="page-header">
+
+    <div>
+        <h1>Bijzondere Kunstwerken</h1>
+
+        <p>
+            Ontdek enkele kunstwerken die wij hebben onderzocht voor ons project.
+        </p>
+    </div>
+
+</section>
+
+<section class="artworks">
+
+    <!-- PICASSO -->
+
+    <div class="artwork-card">
+
+        <img src="afbeeldingen/Schermafbeelding 2026-06-15 154215.png" alt="Petite Chouette">
+
+        <div class="artwork-content">
+
+            <h2>Petite Chouette</h2>
+
+            <p>
+                Dit kunstwerk van Pablo Picasso behoort tot de bekendste werken
+                van het Kröller-Müller Museum.
+            </p>
+
+            <p>
+                Picasso maakte dit werk van alledaagse materialen zoals schroeven,
+                bouten en keramische onderdelen. Daarmee liet hij zien dat kunst
+                niet altijd uit traditionele materialen hoeft te bestaan.
+            </p>
+
+            <div class="info-box">
+                Kunstenaar: Pablo Picasso
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- LA BERCEUSE -->
+
+    <div class="artwork-card">
+
+        <img src="afbeeldingen/Schermafbeelding 2026-06-15 154817.png" alt="La Berceuse">
+
+        <div class="artwork-content">
+
+            <h2>La Berceuse</h2>
+
+            <p>
+                La Berceuse is een van de bekendste schilderijen van Vincent van Gogh.
+            </p>
+
+            <p>
+                Het schilderij toont Augustine Roulin, die een wieg in beweging houdt.
+                Van Gogh gebruikte opvallende kleuren om een gevoel van rust,
+                warmte en troost op te roepen.
+            </p>
+
+            <div class="info-box">
+                Kunstenaar: Vincent van Gogh
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- LANDWEG -->
+
+    <div class="artwork-card">
+
+        <img src="afbeeldingen/Schermafbeelding 2026-06-15 155043.png" alt="Landweg in de Provence bij nacht">
+
+        <div class="artwork-content">
+
+            <h2>Landweg in de Provence bij nacht</h2>
+
+            <p>
+                Dit schilderij werd gemaakt in de laatste maanden van Van Goghs leven.
+            </p>
+
+            <p>
+                Het werk bevat veel elementen die typerend zijn voor Zuid-Frankrijk,
+                zoals cipressen, korenvelden en de heldere sterrenhemel.
+            </p>
+
+            <div class="info-box">
+                Kunstenaar: Vincent van Gogh
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Leer je kunstenaars kennen
+</footer>
+
+</body>
+</html>

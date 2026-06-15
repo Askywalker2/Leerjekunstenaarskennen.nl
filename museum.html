@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kröller-Müller Museum | Van Gogh tot Picasso</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+.page-header{
+    height:60vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1518998053901-5348d3961a04");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+.page-header h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.intro{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.intro h2{
+    color:#1E3A5F;
+    margin-bottom:20px;
+    font-size:40px;
+}
+
+.intro p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.highlights{
+    padding:0 10% 100px;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.highlight-card{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.highlight-card:hover{
+    transform:translateY(-10px);
+}
+
+.highlight-card h3{
+    color:#1E3A5F;
+    margin-bottom:15px;
+}
+
+.gallery{
+    padding:0 10% 100px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#1E3A5F;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.quote{
+    background:#1E3A5F;
+    color:white;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.quote h2{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.quote p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+@media(max-width:768px){
+
+.page-header h1{
+    font-size:42px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+
+<div class="logo">Leer je kunstenaars kennen</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="kunstenaars.html">Kunstenaars</a></li>
+<li><a href="kunstwerken.html">Kunstwerken</a></li>
+<li><a href="museum.html">Museum</a></li>
+<li><a href="ervaring.html">Onze Ervaring</a></li>
+</ul>
+
+</nav>
+
+<section class="page-header">
+
+<div>
+
+<h1>Kröller-Müller Museum</h1>
+
+<p>
+Een van de bekendste kunstmusea van Nederland.
+</p>
+
+</div>
+
+</section>
+
+<section class="intro">
+
+<h2>Over het Museum</h2>
+
+<p>
+Het Kröller-Müller Museum staat bekend om zijn indrukwekkende kunstcollectie.
+Het museum bezit een van de grootste verzamelingen van Vincent van Gogh ter wereld
+en bevat daarnaast vele werken van andere bekende kunstenaars.
+Tijdens ons bezoek kregen wij de kans om verschillende kunstwerken van dichtbij te bekijken
+en meer te leren over hun betekenis en achtergrond.
+</p>
+
+</section>
+
+<section class="highlights">
+
+<div class="highlight-card">
+
+<h3>🎨 Van Gogh Collectie</h3>
+
+<p>
+Het museum beschikt over een van de grootste Van Gogh-collecties ter wereld.
+Hier zijn beroemde schilderijen en tekeningen van dichtbij te bewonderen.
+</p>
+
+</div>
+
+<div class="highlight-card">
+
+<h3>🖼️ Moderne Kunst</h3>
+
+<p>
+Naast Van Gogh bevat het museum ook werken van kunstenaars zoals Pablo Picasso,
+Claude Monet en Piet Mondriaan.
+</p>
+
+</div>
+
+<div class="highlight-card">
+
+<h3>🌳 Beeldentuin</h3>
+
+<p>
+Rondom het museum ligt een grote beeldentuin waar bezoekers kunstwerken
+in de natuur kunnen bekijken.
+</p>
+
+</div>
+
+</section>
+
+<section class="gallery">
+
+<h2>Foto's van het Museum</h2>
+
+<div class="gallery-grid">
+
+<img src="afbeeldingen/Schermafbeelding 2026-06-15 155324.png" alt="">
+<img src="afbeeldingen/Schermafbeelding 2026-06-15 155557.png" alt="">
+<img src="afbeeldingen/Schermafbeelding 2026-06-15 155741.png" alt="">
+
+</div>
+
+</section>
+
+<section class="quote">
+
+<h2>Waarom wij dit museum hebben gekozen</h2>
+
+<p>
+Het Kröller-Müller Museum bood ons de mogelijkheid om kunstwerken van bekende kunstenaars
+te bekijken en verschillende stijlen met elkaar te vergelijken. Hierdoor kregen wij een beter beeld
+van hoe kunstenaars hun ideeën, gevoelens en verhalen verwerken in hun kunst.
+</p>
+
+</section>
+
+<footer>
+© 2026 Leer je kunstenaars kennen
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kunstenaars | Leer je kunstenaars kennen</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+    .page-header{
+        height:60vh;
+
+        background:
+        linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+        url("https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5");
+
+        background-size:cover;
+        background-position:center;
+
+        display:flex;
+        justify-content:center;
+        align-items:center;
+
+        text-align:center;
+        color:white;
+    }
+
+    .page-header h1{
+        font-size:60px;
+        margin-bottom:15px;
+    }
+
+    .artists{
+        padding:100px 10%;
+    }
+
+    .artist-card{
+        background:white;
+        border-radius:20px;
+        overflow:hidden;
+
+        display:grid;
+        grid-template-columns:350px 1fr;
+
+        margin-bottom:50px;
+
+        box-shadow:0 5px 20px rgba(0,0,0,.08);
+        transition:0.3s;
+    }
+
+    .artist-card:hover{
+        transform:translateY(-5px);
+    }
+
+    .artist-card img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+    }
+
+    .artist-content{
+        padding:35px;
+    }
+
+    .artist-content h2{
+        color:#1E3A5F;
+        margin-bottom:20px;
+        font-size:32px;
+    }
+
+    .artist-content p{
+        line-height:1.8;
+        margin-bottom:15px;
+    }
+
+    .artist-highlight{
+        background:#f8f8f8;
+        padding:15px;
+        border-left:5px solid #D4A017;
+        border-radius:8px;
+        margin-top:20px;
+    }
+
+    @media(max-width:900px){
+
+        .artist-card{
+            grid-template-columns:1fr;
+        }
+
+        .artist-card img{
+            height:300px;
+        }
+
+        .page-header h1{
+            font-size:42px;
+        }
+
+    }
+
+    </style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">Leer je kunstenaars kennen</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="kunstenaars.html">Kunstenaars</a></li>
+        <li><a href="kunstwerken.html">Kunstwerken</a></li>
+        <li><a href="museum.html">Museum</a></li>
+        <li><a href="ervaring.html">Onze Ervaring</a></li>
+    </ul>
+</nav>
+
+<section class="page-header">
+
+    <div>
+        <h1>Beroemde Kunstenaars</h1>
+
+        <p>
+            Ontdek vier kunstenaars die de kunstgeschiedenis hebben veranderd.
+        </p>
+    </div>
+
+</section>
+
+<section class="artists">
+
+    <!-- VAN GOGH -->
+
+    <div class="artist-card">
+
+        <img src="afbeeldingen/Schermafbeelding 2026-06-15 152959.png" alt="Vincent van Gogh">
+
+        <div class="artist-content">
+
+            <h2>Vincent van Gogh</h2>
+
+            <p>
+                Vincent van Gogh wordt gezien als een van de meest invloedrijke
+                kunstenaars uit de kunstgeschiedenis. Zijn opvallende kleurgebruik,
+                krachtige penseelstreken en emotionele stijl maken zijn werk
+                wereldwijd herkenbaar.
+            </p>
+
+            <p>
+                Tijdens zijn leven was hij nauwelijks beroemd, maar tegenwoordig
+                behoren zijn schilderijen tot de bekendste ter wereld. Werken zoals
+                <em>De Sterrennacht</em> en <em>Zonnebloemen</em> trekken jaarlijks
+                miljoenen bezoekers.
+            </p>
+
+            <div class="artist-highlight">
+                Bekend van: De Sterrennacht, Zonnebloemen en zijn vele zelfportretten.
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- REMBRANDT -->
+
+    <div class="artist-card">
+
+        <img src="afbeeldingen/Schermafbeelding 2026-06-15 153451.png" alt="Rembrandt van Rijn">
+
+        <div class="artist-content">
+
+            <h2>Rembrandt van Rijn</h2>
+
+            <p>
+                Rembrandt wordt beschouwd als een van de grootste kunstenaars uit
+                de Nederlandse Gouden Eeuw. Hij stond bekend om zijn indrukwekkende
+                gebruik van licht en schaduw.
+            </p>
+
+            <p>
+                Zijn schilderijen laten niet alleen zien hoe mensen eruitzagen,
+                maar ook wie zij waren. Hierdoor voelen zijn werken eeuwen later
+                nog steeds menselijk en levensecht aan.
+            </p>
+
+            <div class="artist-highlight">
+                Bekend van: De Nachtwacht en zijn vele zelfportretten.
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- LEONARDO -->
+
+    <div class="artist-card">
+
+        <img src="afbeeldingen/Schermafbeelding 2026-06-15 153623.png" alt="Leonardo da Vinci">
+
+        <div class="artist-content">
+
+            <h2>Leonardo da Vinci</h2>
+
+            <p>
+                Leonardo da Vinci was veel meer dan alleen kunstenaar. Hij was
+                ook uitvinder, onderzoeker en wetenschapper. Tijdens de renaissance
+                probeerde hij de wereld om zich heen volledig te begrijpen.
+            </p>
+
+            <p>
+                Zijn nieuwsgierigheid leidde tot talloze uitvindingen, schetsen
+                en onderzoeken die ver vooruit waren op zijn tijd.
+            </p>
+
+            <div class="artist-highlight">
+                Bekend van: Mona Lisa en Het Laatste Avondmaal.
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PICASSO -->
+
+    <div class="artist-card">
+
+        <img src="afbeeldingen/Schermafbeelding 2026-06-15 153801.png" alt="Pablo Picasso">
+
+        <div class="artist-content">
+
+            <h2>Pablo Picasso</h2>
+
+            <p>
+                Pablo Picasso veranderde de kunstwereld door traditionele regels
+                los te laten. Hij liet zien dat kunst niet altijd realistisch hoeft
+                te zijn om betekenisvol te zijn.
+            </p>
+
+            <p>
+                Met het kubisme introduceerde hij een compleet nieuwe manier van
+                kijken naar vormen en perspectief. Zijn invloed is nog steeds
+                zichtbaar in moderne kunst en design.
+            </p>
+
+            <div class="artist-highlight">
+                Bekend van: Guernica en het kubisme.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Leer je kunstenaars kennen
+</footer>
+
+</body>
+</html>
